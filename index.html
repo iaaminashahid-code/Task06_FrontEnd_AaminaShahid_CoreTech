@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CoreTech | Business Services</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="CoreTech Home">
+        <span class="brand-dot"></span> CoreTech
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="navMenu">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#services">Services</a>
+        <a class="nav-link" href="#portfolio">Portfolio</a>
+        <a class="nav-link" href="#contact">Contact</a>
+        <a class="nav-cta" href="#contact">Get a Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="badge">Business • Web • UI/UX • SEO</p>
+          <h1>We build modern digital services for growing businesses.</h1>
+          <p class="lead">
+            CoreTech helps startups and companies launch fast, look professional, and convert visitors into customers.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#services">Explore Services</a>
+            <button class="btn ghost" id="openModalBtn" type="button">Watch Overview</button>
+          </div>
+
+          <div class="stats">
+            <div class="stat">
+              <span class="stat-num">120+</span>
+              <span class="stat-label">Projects Delivered</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">4.9/5</span>
+              <span class="stat-label">Client Rating</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">24/7</span>
+              <span class="stat-label">Support</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card reveal">
+          <div class="hero-card-top">
+            <div class="pulse"></div>
+            <p class="muted">Live Performance</p>
+          </div>
+
+          <div class="meter">
+            <span>Speed</span>
+            <div class="bar"><div class="fill" style="width: 92%"></div></div>
+          </div>
+          <div class="meter">
+            <span>SEO</span>
+            <div class="bar"><div class="fill" style="width: 88%"></div></div>
+          </div>
+          <div class="meter">
+            <span>Accessibility</span>
+            <div class="bar"><div class="fill" style="width: 95%"></div></div>
+          </div>
+
+          <div class="hero-mini">
+            <div class="mini-card">
+              <h4>Clean UI</h4>
+              <p class="muted">Modern layout & branding</p>
+            </div>
+            <div class="mini-card">
+              <h4>Fast Deploy</h4>
+              <p class="muted">GitHub Pages / Netlify</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-hint" aria-hidden="true">
+        <span></span>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Our Services</h2>
+          <p class="muted">Everything you need to launch and grow online.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card reveal">
+            <div class="icon">⚡</div>
+            <h3>Web Development</h3>
+            <p class="muted">Responsive websites using modern HTML, CSS, and JavaScript.</p>
+            <ul class="list">
+              <li>Landing pages</li>
+              <li>Business websites</li>
+              <li>Performance focused</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="icon">🎨</div>
+            <h3>UI/UX Design</h3>
+            <p class="muted">Clean design systems that look premium and easy to use.</p>
+            <ul class="list">
+              <li>Wireframes</li>
+              <li>Design consistency</li>
+              <li>Conversion first</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="icon">📈</div>
+            <h3>SEO & Optimization</h3>
+            <p class="muted">Improve speed and ranking with best practices.</p>
+            <ul class="list">
+              <li>On-page SEO</li>
+              <li>Image optimization</li>
+              <li>Fast loading</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section class="section alt" id="portfolio">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Portfolio</h2>
+          <p class="muted">Some recent projects crafted by CoreTech.</p>
+        </div>
+
+        <div class="portfolio-grid">
+          <article class="work reveal">
+            <div class="work-thumb">
+              <span class="work-badge">Website</span>
+              <h3>FinEdge Landing</h3>
+              <p class="muted">High-converting finance landing page.</p>
+            </div>
+            <button class="btn small ghost open-project" data-project="FinEdge Landing" type="button">View Details</button>
+          </article>
+
+          <article class="work reveal">
+            <div class="work-thumb">
+              <span class="work-badge">UI/UX</span>
+              <h3>Clinic Booking UI</h3>
+              <p class="muted">Clean scheduling flow for clinics.</p>
+            </div>
+            <button class="btn small ghost open-project" data-project="Clinic Booking UI" type="button">View Details</button>
+          </article>
+
+          <article class="work reveal">
+            <div class="work-thumb">
+              <span class="work-badge">Brand</span>
+              <h3>TechNova Identity</h3>
+              <p class="muted">Brand kit + website refresh.</p>
+            </div>
+            <button class="btn small ghost open-project" data-project="TechNova Identity" type="button">View Details</button>
+          </article>
+
+          <article class="work reveal">
+            <div class="work-thumb">
+              <span class="work-badge">SEO</span>
+              <h3>ShopBoost Speed</h3>
+              <p class="muted">Performance optimization for eCommerce.</p>
+            </div>
+            <button class="btn small ghost open-project" data-project="ShopBoost Speed" type="button">View Details</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <h2>Let’s build something great</h2>
+          <p class="muted">
+            Share your idea and we’ll get back quickly. This form has validation + success message.
+          </p>
+
+          <div class="info-cards">
+            <div class="info-card">
+              <h4>Email</h4>
+              <p class="muted">hello@coretech.dev</p>
+            </div>
+            <div class="info-card">
+              <h4>Response Time</h4>
+              <p class="muted">Within 24 hours</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="form reveal" id="contactForm" novalidate>
+          <div class="row">
+            <div class="field">
+              <label for="name">Full Name</label>
+              <input id="name" name="name" type="text" placeholder="Your name" />
+              <small class="error" data-error-for="name"></small>
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" />
+              <small class="error" data-error-for="email"></small>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="subject">Subject</label>
+            <input id="subject" name="subject" type="text" placeholder="Project / Inquiry" />
+            <small class="error" data-error-for="subject"></small>
+          </div>
+
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us about your project..."></textarea>
+            <small class="error" data-error-for="message"></small>
+          </div>
+
+          <button class="btn primary" type="submit">Send Message</button>
+          <p class="form-note muted" id="formNote" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="#top"><span class="brand-dot"></span> CoreTech</a>
+        <p class="muted">Modern business services for web, UI/UX and growth.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-bottom muted">
+        © <span id="year"></span> CoreTech. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-card" role="document">
+      <div class="modal-head">
+        <h3 id="modalTitle">CoreTech Overview</h3>
+        <button class="icon-btn" id="closeModalBtn" aria-label="Close modal">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <p class="muted" id="modalText">
+          We build fast, responsive, and clean websites with smooth interactions. This is a demo modal popup feature.
+        </p>
+
+        <div class="modal-actions">
+          <a class="btn primary" href="#contact" id="modalCta">Start a Project</a>
+          <button class="btn ghost" id="modalOk" type="button">Okay</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
